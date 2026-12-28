@@ -1,0 +1,8 @@
+@font-face{font-family:D;src:url(assets/digits.ttf)}
+html,body{margin:0;height:100%;overflow:hidden;background:#000;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+#stage{position:fixed;left:50%;top:50%;width:0;height:0;transform:scale(var(--s));perspective:800px;perspective-origin:0 0}
+.box,.box div{position:absolute;transform-style:preserve-3d}
+.box .f{width:128px;height:110px;left:-64px;top:-55px;border-radius:11px;display:flex;align-items:center;justify-content:center;font:80px/1 D,Arial,Helvetica,sans-serif;letter-spacing:-2px;backface-visibility:hidden;box-shadow:inset 0 0 9px #0005}
+.box .c{width:122px;height:104px;left:-61px;top:-52px;background:#777;backface-visibility:hidden}
+#snd{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#000;color:#999;border:1px solid #555;border-radius:6px;padding:10px 16px;font:14px Arial,sans-serif;cursor:pointer;transition:opacity .4s}
+#snd.on{opacity:0;pointer-events:none}
